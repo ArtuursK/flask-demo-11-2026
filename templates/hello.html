@@ -1,7 +1,58 @@
 <!doctype html>
-<title>Hello from Flask</title>
-{% if person %}
-    <h1>Hello {{ person }}!</h1>
-{% else %}
-    <h1>Hello, World!</h1>
-{% endif %}
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Escape room</title>
+    <style>
+      body {
+        background-image: url("https://plus.unsplash.com/premium_photo-1692063696055-5f8df260b7c1?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D")
+      }
+      .container {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+
+      .button1 {
+        opacity: 0%;
+        background-color: #4CAF50; /* Green */
+        position:absolute;
+        left :4%;
+        top:60%;
+        width: 400px;
+        height: 300px;
+      }
+      .button2 { 
+        opacity: 0%;
+        background-color: #008CBA; /* Blue */
+        position:absolute;
+        left:57%;
+        top:30%;
+        width: 240px;
+        height: 450px;
+      } 
+      .button3 {
+        opacity: 0%;
+        background-color: #f44336; /* Red */
+        position:absolute;
+        left:28%;
+        top: 23%;
+        width: 150px;
+        height: 515px;
+      }
+      button:hover {
+        opacity: 35%;
+        outline: 3px solid white;
+      }
+    </style>
+  </head>
+  <body>
+    <form class="secrets" method="post">
+      <button class="button1" id="button1" type="button" onclick="alert('Dīķī aug ūdensrožu lapu klājiens. Katru dienu šis klājiens kļūst divreiz lielāks. Ja ir nepieciešamas 15 dienas, lai klājiens pārklātu visu dīķi, cik dienās tas pārklāj pusi dīķa?')">Noslēpumus 1</button>
+      <button class="button2" id="button2" type="button" onclick="alert('Kurā gadā notika Saules kauja?')">Noslēpumus 2</button>
+      <a href="second.html"><button class="button3" id="button3" type="button">Izbēgt!</button></a>
+    </form>
+  </body>
+</html>
+
+
